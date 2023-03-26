@@ -194,6 +194,10 @@ The accesskey attribute specifies a shortcut key to activate/focus an element. T
 <html accesskey="a">
 ```
 
+**Attribute Values**
+
+A single character that specifies the shortcut key to activate/focus the element
+
 #### class
 
 The class attribute specifies one or more class names for an element. This attribute is mostly used to point to a class in a style sheet. However, it can also be used by JavaScript (via the HTML DOM) to make changes to HTML elements with a specified class.
@@ -201,6 +205,15 @@ The class attribute specifies one or more class names for an element. This attri
 ```
 <html class="generic">
 ```
+
+**Attribute Values**
+
+Specifies one or more class names for an element. To specify multiple classes, separate the class names with a space, e.g. \<span class="left important">. This allows you to combine several CSS classes for one HTML element.
+
+Naming rules:
+
+* Must begin with a letter A-Z or a-z
+* Can be followed by letters (A-Za-z), digits (0-9), hyphens ("-"), and underscores ("_")
 
 #### contenteditable
 
