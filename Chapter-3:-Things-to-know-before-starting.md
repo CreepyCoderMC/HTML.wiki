@@ -296,3 +296,24 @@ Here is an example of an HTML tag with multiple attributes:
 In this example, the \<a> tag has two attributes: href and target. The href attribute specifies the URL that the link points to, and the target attribute specifies how the link should open (in this case, in a new tab or window).
 
 You can include as many attributes as necessary for a given HTML tag, as long as they are valid attributes for that tag according to the HTML specification.
+
+## What are parent and child tags
+
+In HTML, parent and child tags refer to the relationship between nested HTML tags.
+
+A parent tag is an HTML tag that contains one or more child tags. In other words, it is the outer tag that encloses one or more inner tags. The parent tag defines a larger section of content that may contain other HTML elements.
+
+A child tag, on the other hand, is an HTML tag that is contained within a parent tag. It is an inner tag that is nested within the parent tag. The child tag can be used to add specific content or styling within the larger section defined by the parent tag.
+
+For example, in the following HTML code:
+
+```
+<div>
+  <h1>Hello World!</h1>
+  <p>This is a paragraph of text.</p>
+</div>
+```
+
+The \<div> tag is the parent tag, which contains two child tags: the \<h1> tag and the \<p> tag. The content of the child tags (the heading and the paragraph) are contained within the larger section defined by the parent \<div> tag.
+
+It's important to note that not all HTML tags can be used as parent or child tags. Some HTML tags are standalone and do not contain or be contained by other tags.
