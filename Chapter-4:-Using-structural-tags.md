@@ -182,7 +182,7 @@ In this example, the \<html> tag is used to define the basic structure of the pa
 
 ### Attributes for \<html> tag
 
-1. accesskey
+#### accesskey
 
 The accesskey attribute specifies a shortcut key to activate/focus an element. The value must be a single character (a letter or a digit).
 
@@ -194,7 +194,7 @@ The accesskey attribute specifies a shortcut key to activate/focus an element. T
 <html accesskey="a">
 ```
 
-2. class
+#### class
 
 The class attribute specifies one or more class names for an element. This attribute is mostly used to point to a class in a style sheet. However, it can also be used by JavaScript (via the HTML DOM) to make changes to HTML elements with a specified class.
 
@@ -202,14 +202,22 @@ The class attribute specifies one or more class names for an element. This attri
 <html class="generic">
 ```
 
-3. 
+#### contenteditable
 
+The contenteditable attribute specifies whether the content of an element is editable or not.
 
+>When the contenteditable attribute is not set on an element, the element will inherit it from its parent.
 
+```
+<html contenteditable="true">
+```
 
+**Attribute Values**
 
+* true: Specifies that the element is editable
+* false: Specifies that the element is not editable
 
-1. xmlns
+#### xmlns
 
 The xmlns attribute specifies the xml namespace for a document.
 
@@ -250,5 +258,6 @@ The xmlns attribute specifies the xml namespace for a document.
 <tr><td>html</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>accesskey</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>class</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>contenteditable</td><td>4.0</td><td>6.0</td><td>3.5</td><td>3.1</td><td>10.1</td></tr>
 
 </table>
