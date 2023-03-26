@@ -1,4 +1,4 @@
-# Things to know about before starting
+# Things to know before starting
 
 ## Don't forget to close the tags
 
@@ -282,3 +282,17 @@ Broken links can occur when a link points to a page or resource that does not ex
 With the increasing use of mobile devices, it is important to test the responsiveness of the web page to ensure that it displays correctly on different screen sizes and resolutions. Not testing the responsiveness of the web page can lead to a poor user experience and may cause users to leave the website.
 
 In summary, not testing the code is a common mistake made in HTML development that can lead to errors, bugs, and inconsistencies in the code. It is important to test the code in different browsers, validate the code, check for broken links, and test the responsiveness of the web page to ensure that it is displaying correctly.
+
+## Multiple attributes in tags
+
+A tag can have multiple attributes. You can specify multiple attributes for a single HTML tag by including them inside the opening tag, separated by spaces.
+
+Here is an example of an HTML tag with multiple attributes:
+
+```
+<a href="https://www.example.com" target="_blank">Link to Example</a>
+```
+
+In this example, the \<a> tag has two attributes: href and target. The href attribute specifies the URL that the link points to, and the target attribute specifies how the link should open (in this case, in a new tab or window).
+
+You can include as many attributes as necessary for a given HTML tag, as long as they are valid attributes for that tag according to the HTML specification.
