@@ -176,3 +176,16 @@ In **HTML**, **attributes** can be expressed in different ways, depending on the
 > When the **attribute** values are not enclosed in any quotes. This method is generally only recommended for **attributes** with simple values that don't contain spaces or special characters.
 
 Regardless of which method is used, it's important to be consistent in your syntax and use the same method throughout your **HTML code** to ensure consistency and readability.
+
+## What types of HTML tags are there
+
+HTML tags can be divided into several groups based on their purpose and functionality. Here are some of the main groups:
+
+1. Structural tags: These tags are used to define the basic structure of an HTML document, such as headings, paragraphs, lists, and sections.
+2. Formatting tags: These tags are used to add formatting to text and other content, such as bold, italic, underline, and color.
+3. Link tags: These tags are used to create hyperlinks that allow users to navigate between different pages or sections of a website.
+4. Image tags: These tags are used to display images on a web page, and can include attributes such as width, height, and alt text.
+5. Form tags: These tags are used to create interactive forms that allow users to submit data to a web server, and can include elements such as input fields, radio buttons, checkboxes, and buttons.
+6. Semantic tags: These tags are used to add semantic meaning to content, such as header, footer, nav, and section, which can improve accessibility and search engine optimization.
+
+Overall, HTML tags provide a way to structure and format content on a web page, and can be combined in various ways to create a wide range of different layouts and designs.
