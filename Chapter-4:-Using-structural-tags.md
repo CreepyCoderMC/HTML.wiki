@@ -309,6 +309,47 @@ Here are some examples of using the dir attribute:
 * rtl: Right-to-left text direction
 * auto: Let the browser figure out the text direction, based on the content (only recommended if the text direction is unknown)
 
+#### draggable attribute
+
+The draggable attribute is used to indicate whether an element can be dragged and dropped by the user. It is a Boolean attribute, meaning that it can have only two values: true and false.
+
+When the draggable attribute is set to auto, the browser determines whether the element should be draggable or not. This depends on several factors, including the element's content and context.
+
+For example, if an image element has a link as its parent, the browser may assume that the image should not be draggable, as the link's primary purpose is to navigate to a new page, not to drag the image. However, if the image element is used as a visual element in a drag-and-drop interface, the browser may assume that the image should be draggable.
+
+Setting the draggable attribute to auto can be useful in cases where the draggability of an element may depend on context and cannot be determined by the author.
+
+Here is an example of how the draggable attribute can be used:
+
+```
+<img src="example.png" alt="Example image" draggable="true">
+```
+
+In this example, the img element has the draggable attribute set to true, which means that it can be dragged and dropped by the user. If the draggable attribute were set to false, the image would not be draggable.
+
+The draggable attribute can also be set dynamically using JavaScript. Here is an example:
+
+```
+<div id="myDiv" draggable="false">Drag me!</div>
+
+<script>
+    var myDiv = document.getElementById("myDiv");
+    myDiv.addEventListener("dragstart", function(event) {
+        event.dataTransfer.setData("text/plain", "This text can be dragged.");
+        myDiv.setAttribute("draggable", "true");
+    });
+</script>
+```
+
+In this example, the div element has the draggable attribute set to false initially. When the user starts dragging the element (by clicking and holding the mouse button), the dragstart event is fired, and a data transfer is initiated. The draggable attribute is then set to true using the setAttribute() method. This allows the user to continue dragging the element even after the dragstart event has finished.
+
+**Attribute Values**
+
+* true: Specifies that the element is draggable
+* false: Specifies that the element is not draggable
+* auto: Uses the default behavior of the browser
+
+
 
 
 
@@ -345,6 +386,7 @@ Here are some examples of using the dir attribute:
 <tr><td>contenteditable</td><td>4.0</td><td>6.0</td><td>3.5</td><td>3.1</td><td>10.1</td></tr>
 <tr><td>data-*</td><td>4.0</td><td>5.5</td><td>2.0</td><td>3.1</td><td>9.6</td></tr>
 <tr><td>dir</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>draggable</td><td>4.0</td><td>9.0</td><td>3.5</td><td>6.0</td><td>12.0</td></tr>
 
 
 </table>
