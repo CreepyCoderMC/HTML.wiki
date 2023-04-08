@@ -241,6 +241,35 @@ The xmlns attribute specifies the xml namespace for a document.
 ```
 <html xmlns="http://www.w3.org/1999/xhtml">
 ```
+
+#### data-*
+
+The data-* attribute is a custom data attribute that can be added to any HTML element to store custom data private to the page or application. The * can be replaced with any descriptive name to create a custom data attribute.
+
+For example, suppose we have a web page that displays a list of products, and we want to store some additional data about each product, such as the product ID, price, and description. We can use the data-* attribute to store this additional data as follows:
+
+```
+<ul>
+  <li data-product-id="1" data-price="10.99" data-description="Lorem ipsum dolor sit amet.">Product 1</li>
+  <li data-product-id="2" data-price="19.99" data-description="Consectetur adipiscing elit.">Product 2</li>
+  <li data-product-id="3" data-price="5.99" data-description="Sed do eiusmod tempor incididunt.">Product 3</li>
+</ul>
+```
+
+In this example, we have added three custom data attributes to each <li> element: data-product-id, data-price, and data-description. Each attribute has a different value for each product.
+
+We can then use JavaScript or CSS to access the custom data attributes and perform various actions based on the stored data. For example, we can use JavaScript to display more information about a product when a user clicks on it, or we can use CSS to style different products based on their price or description.
+
+It's important to note that the data-* attribute does not affect the layout or functionality of the web page by itself. It is simply a way to store additional data that can be accessed and manipulated by other scripts or stylesheets.
+
+
+
+
+
+
+
+
+
 **Browser support**
 <table>
 <thead>
