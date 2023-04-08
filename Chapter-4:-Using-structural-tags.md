@@ -182,7 +182,7 @@ In this example, the \<html> tag is used to define the basic structure of the pa
 
 ### Attributes for \<html> tag
 
-#### accesskey
+#### accesskey attribute
 
 The accesskey attribute specifies a shortcut key to activate/focus an element. The value must be a single character (a letter or a digit).
 
@@ -198,7 +198,7 @@ The accesskey attribute specifies a shortcut key to activate/focus an element. T
 
 A single character that specifies the shortcut key to activate/focus the element
 
-#### class
+#### class attribute
 
 The class attribute specifies one or more class names for an element. This attribute is mostly used to point to a class in a style sheet. However, it can also be used by JavaScript (via the HTML DOM) to make changes to HTML elements with a specified class.
 
@@ -215,7 +215,7 @@ Naming rules:
 * Must begin with a letter A-Z or a-z
 * Can be followed by letters (A-Za-z), digits (0-9), hyphens ("-"), and underscores ("_")
 
-#### contenteditable
+#### contenteditable attribute
 
 The contenteditable attribute specifies whether the content of an element is editable or not.
 
@@ -242,7 +242,7 @@ The xmlns attribute specifies the xml namespace for a document.
 <html xmlns="http://www.w3.org/1999/xhtml">
 ```
 
-#### data-*
+#### data-* attribute
 
 The data-* attribute is a custom data attribute that can be added to any HTML element to store custom data private to the page or application. The * can be replaced with any descriptive name to create a custom data attribute.
 
@@ -262,10 +262,52 @@ We can then use JavaScript or CSS to access the custom data attributes and perfo
 
 It's important to note that the data-* attribute does not affect the layout or functionality of the web page by itself. It is simply a way to store additional data that can be accessed and manipulated by other scripts or stylesheets.
 
+**Attribute Values**
 
+* Specifies the value of the attribute (as a string)
 
+#### dir attribute
 
+The dir attribute specifies the text directionality of an element's content, either left-to-right (LTR) or right-to-left (RTL). This attribute is often used in internationalization and localization (i18n) to support languages that are written from right to left, such as Arabic, Hebrew, and Persian.
 
+The dir attribute can be added to almost any HTML element and takes two possible values:
+
+ltr: sets the text direction to left-to-right
+rtl: sets the text direction to right-to-left
+
+Here are some examples of using the dir attribute:
+
+1. Setting the direction of a paragraph to right-to-left:
+
+```
+<p dir="rtl">مرحبا بالعالم</p>
+```
+
+2. Setting the direction of an input field to left-to-right:
+
+```
+<input type="text" dir="ltr">
+```
+
+3. Setting the direction of a whole page to right-to-left:
+
+```
+<html dir="rtl">
+  <head>
+    <title>My Website</title>
+  </head>
+  <body>
+    <h1>مرحبا بالعالم</h1>
+    <p>هذا هو موقعي الإلكتروني الرائع</p>
+  </body>
+</html>
+```
+
+**Attribute Values**
+
+* ltr: Left-to-right text direction. (Default if not specified)
+* rtl: Right-to-left text direction
+* auto: Let the browser figure out the text direction, based on the content (only recommended if the text direction is unknown)
 
 
 
@@ -301,5 +343,8 @@ It's important to note that the data-* attribute does not affect the layout or f
 <tr><td>accesskey</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>class</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>contenteditable</td><td>4.0</td><td>6.0</td><td>3.5</td><td>3.1</td><td>10.1</td></tr>
+<tr><td>data-*</td><td>4.0</td><td>5.5</td><td>2.0</td><td>3.1</td><td>9.6</td></tr>
+<tr><td>dir</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+
 
 </table>
